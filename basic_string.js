@@ -1,0 +1,38 @@
+// let nam="Asish";
+// console.log(nam);
+// console.log(nam.length);
+// let friend='subhajeet Benarjee';
+// console.log(friend);
+// console.log(friend.length);
+// let c=`${nam} is a friend of ${friend}`;
+// console.log(c);
+// console.log(c[0]);
+// let name1="Asish";
+// console.log(name1.toLowerCase());
+// console.log(name1.toUpperCase());
+// console.log(name1.slice(2,4));
+// console.log(name1.slice(2));
+// let name2="Asish Bhai";
+// console.log(name2);
+// console.log(name2.replace("Bhai","Bera"));
+// let name3="asish\"";
+// console.log(name3.length);
+// console.log(name1.concat(" is a friend of ",name2))
+// console.log(`${name1} is a friend of ${name2}`);
+// let name4="         Asish       ";
+// console.log(name4);
+// console.log(name4.trim());
+// let name5="Asish";
+// console.log(name5.charAt(3));
+// console.log(name5.indexOf("s"));
+// console.log(name5.lastIndexOf("s"));
+// console.log(name5.startsWith("Asish"));
+// console.log(name5.endsWith("h"))
+// let name6="89-72-47-38-04";
+// name6=name6.replaceAll("-","");
+// console.log(name6);
+// let nam=window.prompt("Enter your username: ");
+let n="asish";
+console.log(n);
+n="subho";
+console.log(n);

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Animation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<style>
+    body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f8ff;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    text-align: center;
+}
+
+h1 {
+    font-size: 3em;
+    color: #ff69b4;
+}
+
+.balloons {
+    position: relative;
+    height: 200px;
+}
+
+.balloon {
+    width: 50px;
+    height: 70px;
+    background-color: #ff69b4;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 0;
+    animation: float 5s ease-in-out infinite;
+}
+
+#balloon1 {
+    left: 20%;
+    animation-delay: 0s;
+}
+
+#balloon2 {
+    left: 50%;
+    animation-delay: 2s;
+}
+
+#balloon3 {
+    left: 80%;
+    animation-delay: 4s;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-200px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+</style>
+<body>
+    <div class="container">
+        <h1>Happy Birthday!</h1>
+        <div class="balloons">
+            <div class="balloon" id="balloon1"></div>
+            <div class="balloon" id="balloon2"></div>
+            <div class="balloon" id="balloon3"></div>
+        </div>
+    </div>
+    <script src="script.js">
+        document.addEventListener('DOMContentLoaded', () => {
+    const balloons = document.querySelectorAll('.balloon');
+    balloons.forEach(balloon => {
+        balloon.addEventListener('animationiteration', () => {
+            balloon.style.left = `${Math.random() * 100}%`;
+        });
+    });
+});
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+body
+{
+    background-color: #212121;
+}
+h1{
+    color: orangered;
+}
+p{
+    color: blue;
+    font-size: 1.4rem;
+}
+button{
+    color: green;
+    border-radius: 3px;
+    font-size: 1rem;
+    background-color: aqua;
+    border-color: red;
+}
+button:hover{
+    background-color: blueviolet;
+    color: white;
+}
+span{
+    display: none;
+}
+h2
+{
+    color: yellow;
+}
+li
+{
+    color: white;
+}

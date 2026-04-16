@@ -1,0 +1,18 @@
+body
+{
+    background-color: #212122;
+}
+li
+{
+    list-style-type: none;
+}
+img
+{
+    width: 300px;
+    height: auto;
+    padding-bottom: 15px;
+}
+h1
+{
+    color: #fff;
+}

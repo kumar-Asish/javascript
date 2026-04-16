@@ -1,0 +1,144 @@
+.assignment-form-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.form-header {
+  text-align: center;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 20px;
+}
+
+.form-header h1 {
+  color: #202124;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.department, .submission-date, .contact {
+  color: #5f6368;
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+.google-account-notice {
+  background-color: #f8f9fa;
+  border: 1px solid #dadce0;
+  border-radius: 4px;
+  padding: 10px;
+  margin: 15px 0;
+  font-size: 13px;
+  color: #3c4043;
+}
+
+.required-field {
+  color: #d93025;
+  font-size: 13px;
+  font-style: italic;
+}
+
+.assignment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-section label {
+  font-weight: 500;
+  color: #202124;
+}
+
+.form-section input[type="text"],
+.form-section input[type="email"] {
+  padding: 10px;
+  border: 1px solid #dadce0;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.form-section input[type="file"] {
+  padding: 10px 0;
+}
+
+.email-record {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.department-info {
+  padding: 10px;
+  background-color: #f8f9fa;
+  border-radius: 4px;
+  border: 1px solid #dadce0;
+}
+
+.file-requirements {
+  font-size: 13px;
+  color: #5f6368;
+  margin-top: 5px;
+}
+
+.error {
+  color: #d93025;
+  font-size: 13px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.form-actions button {
+  padding: 10px 24px;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.form-actions button[type="submit"] {
+  background-color: #1a73e8;
+  color: white;
+}
+
+.form-actions button[type="submit"]:hover {
+  background-color: #1765cc;
+}
+
+.form-actions button[type="submit"]:disabled {
+  background-color: #8ab4f8;
+  cursor: not-allowed;
+}
+
+.clear-form {
+  background-color: #f1f3f4;
+  color: #3c4043;
+}
+
+.clear-form:hover {
+  background-color: #e8eaed;
+}
+
+.form-footer {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #ddd;
+  font-size: 12px;
+  color: #5f6368;
+  text-align: center;
+}

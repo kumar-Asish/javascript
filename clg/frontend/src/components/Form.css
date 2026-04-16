@@ -1,0 +1,97 @@
+/* General Container */
+.form-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  background: #f7f7f7;
+}
+
+/* Top Header (Google Form style) */
+.form-header {
+  background-color: #8b4513; /* Brownish */
+  height: 8px;
+  width: 100%;
+}
+
+/* Card */
+.form-card {
+  background: white;
+  padding: 20px 25px;
+  border-radius: 8px;
+  margin-top: 20px;
+  max-width: 600px;
+  width: 90%;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Title */
+.form-title {
+  text-align: center;
+  color: #4a2c2a;
+  margin-bottom: 5px;
+}
+
+/* Subtitle */
+.form-subtitle {
+  text-align: center;
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* Labels */
+label {
+  font-weight: bold;
+  margin-top: 10px;
+  display: block;
+}
+
+/* Inputs */
+input, select {
+  margin-top: 5px;
+  padding: 8px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  outline: none;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+input:focus, select:focus {
+  border-color: #8b4513;
+}
+
+/* Button */
+button {
+  margin-top: 15px;
+  padding: 10px;
+  background: #8b4513;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 16px;
+  width: 100%;
+}
+
+button:hover {
+  background: #6f3410;
+}
+
+/* Message */
+.form-message {
+  text-align: center;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .form-card {
+    padding: 15px;
+  }
+  .form-title {
+    font-size: 18px;
+  }
+}

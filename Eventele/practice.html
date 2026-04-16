@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body id="mybody">
+    <button id="mybtn">Click me</button>
+    <p id="para"></p>
+</body>
+<script>
+    const fr=document.getElementById("mybtn")
+    const bo=document.getElementById("mybody")
+    const par=document.getElementById("para")
+    fr.addEventListener("click",myfun)
+    function myfun()
+    {
+        par.innerHTML="Hello Tech Asish"
+        par.style.color="orangered"
+        bo.style.backgroundColor="black"
+        fr.style.backgroundColor="green"
+        // alert("your button color is changed")
+
+    }
+</script>
+</html>

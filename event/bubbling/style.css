@@ -1,0 +1,36 @@
+h1
+{
+    color:orangered;
+    font-family: cursive;
+    font-weight: 700;
+}
+div
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.green
+{
+    height: 400px;
+    width: 500px;
+    background-color: green;
+}
+.red
+{
+    height: 300px;
+    width: 400px;
+    background-color: red;
+}
+.blue
+{
+    height: 200px;
+    width: 300px;
+    background-color: blue;
+}
+.aqua
+{
+    height: 100px;
+    width: 200px;
+    background-color: aqua;
+}

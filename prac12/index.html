@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>CrixBlog</h1>
+    <button id="start">start</button>
+    <button id="stop">stop</button>
+</body>
+
+<script>
+
+    const start = document.querySelector("#start");
+    const stop = document.querySelector("#stop");
+
+    const startPrint = (e) => {
+        console.log(e, Date.now());
+    }
+
+    let setTime;
+    start.addEventListener('click', () => {
+        setTime = setInterval(startPrint, 1000, "Hi Asish")
+        
+    })
+
+    stop.addEventListener('click',()=>{
+        clearInterval(setTime);
+        console.log("Print stopped.");
+    })
+
+
+</script>
+
+</html>

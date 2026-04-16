@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body
+    {
+        background-color: orangered;
+        text-transform: capitalize;
+        font-family: 'Courier New', Courier, monospace;
+        font-weight: 700;
+    }
+    #main
+    {
+        text-align: center;
+        cursor: pointer;
+    }
+</style>
+<body id="body22">
+    <div id="main">
+        <p id="check1">Light Mode</p>
+        <p id="check2">Dark Mode</p>
+        <p id="light"></p>
+        <p id="dark"></p>
+    </div>
+</body>
+<script>
+    const checkbox1=document.getElementById("check1")
+    const checkbox2=document.getElementById("check2")
+    const l=document.getElementById("light")
+    const d=document.getElementById("dark")
+    const kl=document.getElementById("body22")
+    checkbox1.addEventListener("click",myfun);
+    function myfun()
+    {
+        kl.style.backgroundColor="white";
+        l.innerHTML="You are select Light Mode ";
+        l.style.color="black"
+        checkbox1.style.color="black"
+        checkbox2.style.color="black"
+        // checkbox1.style.display="none"
+
+
+    }
+    function myfu()
+    {
+        kl.style.backgroundColor="black";
+        l.innerHTML="You are select dark Mode ";
+        l.style.color="white"
+        checkbox1.style.color="white"
+        checkbox2.style.color="white"
+        // checkbox2.style.display="none"
+    }
+    checkbox2.addEventListener("click",myfu);
+
+
+</script>
+</html>

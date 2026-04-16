@@ -1,0 +1,40 @@
+body
+{
+    background: #212121;
+}
+h1
+{
+    color: orangered;
+}
+.container {
+    color: green;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.card {
+    width: 100px;
+    height: 120px;
+    background-color: brown;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    font-size: 36px;
+}
+.add-card {
+    cursor: pointer;
+    background-color: blueviolet;
+    color: white;
+    position: absolute;
+    bottom: 33px;
+    right: 32px;
+    border-radius: 100%;
+    -webkit-border-radius: 100%;
+    -moz-border-radius: 100%;
+    -ms-border-radius: 100%;
+    -o-border-radius: 100%;
+    height: 50px;
+    width: 50px;
+}
